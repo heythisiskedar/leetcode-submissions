@@ -12,6 +12,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/heythisiskedar/leetcode-submissions/tree/master/0014-longest-common-prefix) |
+| [0076-minimum-window-substring](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0076-minimum-window-substring/) | Hard |
 | [0151-reverse-words-in-a-string](https://github.com/heythisiskedar/leetcode-submissions/tree/master/0151-reverse-words-in-a-string) |
 | [0282-expression-add-operators](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0282-expression-add-operators/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
@@ -122,6 +123,7 @@
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0076-minimum-window-substring](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0076-minimum-window-substring/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/heythisiskedar/leetcode-submissions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
@@ -134,6 +136,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0076-minimum-window-substring](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0076-minimum-window-substring/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0904-fruit-into-baskets/) | Medium |
 <!---LeetCode Topics End-->
