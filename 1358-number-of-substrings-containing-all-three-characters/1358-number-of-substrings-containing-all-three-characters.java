@@ -1,18 +1,13 @@
 class Solution {
     public int numberOfSubstrings(String s) {
-        int n = s.length();
-        int[] count = new int[3];
+        int[] lastSeen = {-1, -1, -1};
         int res = 0;
 
-        int l = 0;
-        for (int r = 0; r < n; r++) {
-            count[s.charAt(r) - 'a'] += 1;
+        for (int i = 0; i < s.length(); i++) {
+            lastSeen[s.charAt(i) - 'a'] = i;
 
-            while (count[0] > 0 && count[1] > 0 && count[2] > 0) {
-                res += n - r;
-                count[s.charAt(l) - 'a'] -= 1;
-                l++;
-            }
+            int minIndex = Math.min(lastSeen[0], Math.min(lastSeen[1], lastSeen[2]));
+            res += minIndex + 1;
         }
 
         return res;
