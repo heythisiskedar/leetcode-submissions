@@ -42,6 +42,7 @@
 | [0735-asteroid-collision](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0735-asteroid-collision/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0930-binary-subarrays-with-sum/) | Medium |
+| [0992-subarrays-with-k-different-integers](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1004-max-consecutive-ones-iii](https://github.com/heythisiskedar/leetcode-submissions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/heythisiskedar/leetcode-submissions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/heythisiskedar/leetcode-submissions/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
@@ -131,6 +132,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0930-binary-subarrays-with-sum/) | Medium |
+| [0992-subarrays-with-k-different-integers](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1004-max-consecutive-ones-iii](https://github.com/heythisiskedar/leetcode-submissions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/heythisiskedar/leetcode-submissions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/heythisiskedar/leetcode-submissions/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
@@ -149,6 +151,11 @@
 | [0424-longest-repeating-character-replacement](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0930-binary-subarrays-with-sum/) | Medium |
+| [0992-subarrays-with-k-different-integers](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1248-count-number-of-nice-subarrays](https://github.com/heythisiskedar/leetcode-submissions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/heythisiskedar/leetcode-submissions/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0992-subarrays-with-k-different-integers](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 <!---LeetCode Topics End-->
