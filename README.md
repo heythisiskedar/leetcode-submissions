@@ -22,6 +22,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0007-reverse-integer/) | Medium |
+| [0268-missing-number](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0268-missing-number/) | Easy |
 | [0282-expression-add-operators](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0282-expression-add-operators/) | Hard |
 | [0507-perfect-number](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0507-perfect-number/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/heythisiskedar/leetcode-submissions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
@@ -37,6 +38,7 @@
 | [0014-longest-common-prefix](https://github.com/heythisiskedar/leetcode-submissions/tree/master/0014-longest-common-prefix) |
 | [0088-merge-sorted-array](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0152-maximum-product-subarray/) | Medium |
+| [0268-missing-number](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0268-missing-number/) | Easy |
 | [0455-assign-cookies](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0455-assign-cookies/) | Easy |
 | [0493-reverse-pairs](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0493-reverse-pairs/) | Hard |
 | [0735-asteroid-collision](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0735-asteroid-collision/) | Medium |
@@ -59,10 +61,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0088-merge-sorted-array/) | Easy |
+| [0268-missing-number](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0268-missing-number/) | Easy |
 | [0455-assign-cookies](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0455-assign-cookies/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0268-missing-number/) | Easy |
 | [0493-reverse-pairs](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0493-reverse-pairs/) | Hard |
 | [1004-max-consecutive-ones-iii](https://github.com/heythisiskedar/leetcode-submissions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 ## Divide and Conquer
@@ -148,6 +152,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0076-minimum-window-substring](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0076-minimum-window-substring/) | Hard |
+| [0268-missing-number](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0268-missing-number/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0930-binary-subarrays-with-sum/) | Medium |
@@ -158,4 +163,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0992-subarrays-with-k-different-integers](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0268-missing-number/) | Easy |
 <!---LeetCode Topics End-->
