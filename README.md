@@ -36,6 +36,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/heythisiskedar/leetcode-submissions/tree/master/0014-longest-common-prefix) |
+| [0054-spiral-matrix](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0054-spiral-matrix/) | Medium |
 | [0088-merge-sorted-array](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0268-missing-number](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0268-missing-number/) | Easy |
@@ -103,6 +104,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0054-spiral-matrix](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0054-spiral-matrix/) | Medium |
 | [0735-asteroid-collision](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0735-asteroid-collision/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -167,4 +169,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0268-missing-number/) | Easy |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0054-spiral-matrix](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0054-spiral-matrix/) | Medium |
 <!---LeetCode Topics End-->
