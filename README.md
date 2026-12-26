@@ -38,6 +38,7 @@
 | [0014-longest-common-prefix](https://github.com/heythisiskedar/leetcode-submissions/tree/master/0014-longest-common-prefix) |
 | [0054-spiral-matrix](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0054-spiral-matrix/) | Medium |
 | [0088-merge-sorted-array](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0088-merge-sorted-array/) | Easy |
+| [0119-pascals-triangle-ii](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0268-missing-number](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0268-missing-number/) | Easy |
 | [0455-assign-cookies](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0455-assign-cookies/) | Easy |
@@ -57,6 +58,7 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0119-pascals-triangle-ii](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0152-maximum-product-subarray/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
