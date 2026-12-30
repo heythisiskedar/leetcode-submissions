@@ -37,6 +37,7 @@
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/heythisiskedar/leetcode-submissions/tree/master/0014-longest-common-prefix) |
 | [0054-spiral-matrix](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0054-spiral-matrix/) | Medium |
+| [0073-set-matrix-zeroes](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0088-merge-sorted-array](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0119-pascals-triangle-ii](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0152-maximum-product-subarray/) | Medium |
@@ -155,6 +156,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0073-set-matrix-zeroes](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0076-minimum-window-substring](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0076-minimum-window-substring/) | Hard |
 | [0268-missing-number](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0268-missing-number/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
@@ -175,4 +177,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0054-spiral-matrix/) | Medium |
+| [0073-set-matrix-zeroes](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0073-set-matrix-zeroes/) | Medium |
 <!---LeetCode Topics End-->
