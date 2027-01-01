@@ -4,6 +4,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0015-3sum/) | Medium |
 | [0061-rotate-list](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0061-rotate-list/) | Medium |
 | [0088-merge-sorted-array](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0151-reverse-words-in-a-string](https://github.com/heythisiskedar/leetcode-submissions/tree/master/0151-reverse-words-in-a-string) |
@@ -37,6 +38,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0001-two-sum/) | Easy |
 | [0014-longest-common-prefix](https://github.com/heythisiskedar/leetcode-submissions/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0015-3sum/) | Medium |
 | [0054-spiral-matrix](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0088-merge-sorted-array](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0088-merge-sorted-array/) | Easy |
@@ -65,6 +67,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0015-3sum/) | Medium |
 | [0088-merge-sorted-array](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0268-missing-number](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0268-missing-number/) | Easy |
 | [0455-assign-cookies](https://github.com/heythisiskedar/leetcode-submissions/tree/main/0455-assign-cookies/) | Easy |
